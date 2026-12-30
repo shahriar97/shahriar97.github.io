@@ -166,7 +166,7 @@
 - کارخانه شریک انحصاری تولید و بسته‌بندی پیشرفته: [[Companies- Benchmark-02/صنعت نیمه هادی جهان/ریخته گری(Foundry- تولید ویفر و ساخت فیزیکی تراشه)/TSMC\|TSMC]]
 - شرکای ابزارهای طراحی مدار مجتمع و وریفیکاسیون سیلیکون: [[Synopsys\|Synopsys]] | [[Cadence Design Systems\|Cadence Design Systems]]
 - شرکای بسته‌بندی برون‌سپاری‌شده و تست: [[ASE Technology Holding\|ASE Technology Holding]] | Amkor Technology
-- شرکای تجهیزات زیرساخت فاندری: [[ASML\|ASML]] | [[Applied Materials\|Applied Materials]] | [[Lam Research\|Lam Research]]
+- شرکای تجهیزات زیرساخت فاندری: [[../تجهیزات ساخت نیمه هادی(SME- WFE)/ASML 2\|../تجهیزات ساخت نیمه هادی(SME- WFE)/ASML 2]] | [[Applied Materials\|Applied Materials]] | [[Lam Research\|Lam Research]]
 
 ### مشتریان کلیدی، هایپراسکیلرها و قطب‌های مصرف
 - غول‌های مراکز داده و توسعه مشترک تراشه‌های هوش مصنوعی: [[Alphabet\|Alphabet]] | [[Meta\|Meta]] | [[Microsoft\|Microsoft]] | [[Amazon\|Amazon]] | [[ByteDance\|ByteDance]]

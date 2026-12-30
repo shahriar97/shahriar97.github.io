@@ -97,7 +97,7 @@
   - استارتاپ‌های مواد دوبعدی (2D Materials مانند MoS2 و گرافن) جهت کانال‌های نانومتری نسل بعد.
 
 ## پیوندهای گرافی زیست‌بوم (Obsidian Graph Links)
-- تأمین‌کنندگان تجهیزات حیاتی: [[ASML\|ASML]]، [[Applied Materials\|Applied Materials]]، [[Lam Research\|Lam Research]]، [[Tokyo Electron\|Tokyo Electron]]، [[KLA\|KLA]].
+- تأمین‌کنندگان تجهیزات حیاتی: [[../تجهیزات ساخت نیمه هادی(SME- WFE)/ASML 2\|../تجهیزات ساخت نیمه هادی(SME- WFE)/ASML 2]]، [[Applied Materials\|Applied Materials]]، [[Lam Research\|Lam Research]]، [[Tokyo Electron\|Tokyo Electron]]، [[KLA\|KLA]].
 - تأمین‌کنندگان مواد شیمیایی و خام: [[Shin-Etsu Chemical\|Shin-Etsu Chemical]]، [[SUMCO\|SUMCO]]، [[JSR Corporation\|JSR Corporation]]، [[Linde\|Linde]].
 - مشتریان محوری: [[Apple\|Apple]]، [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/NVIDIA.md\|NVIDIA.md]]، [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/AMD\|AMD]]، [[Industries -04/Qualcomm\|Industries -04/Qualcomm]]، [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/MediaTek\|MediaTek]]، [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Broadcom\|Broadcom]].
 - رقبا در فاندری: [[Samsung Electronics\|Samsung Electronics]]، [[Intel Foundry\|Intel Foundry]]، [[GlobalFoundries\|GlobalFoundries]]، [[UMC\|UMC]].

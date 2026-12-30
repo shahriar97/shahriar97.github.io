@@ -193,7 +193,7 @@
 - کارخانه همکار انحصاری تولید ویفرهای پیشرفته: [[Companies- Benchmark-02/صنعت نیمه هادی جهان/ریخته گری(Foundry- تولید ویفر و ساخت فیزیکی تراشه)/TSMC\|TSMC]]
 - شرکای ابزارهای طراحی مدارات مجتمع (EDA) و وریفیکاسیون سیلیکون: [[Synopsys\|Synopsys]] | [[Cadence Design Systems\|Cadence Design Systems]]
 - شرکای بسته‌بندی و تست نیمه‌هادی پیشرفته: [[ASE Technology Holding\|ASE Technology Holding]] | Amkor Technology
-- شرکای زیرساخت تجهیزات لیتوگرافی و ساخت فاندری: [[ASML\|ASML]] | [[Applied Materials\|Applied Materials]] | [[Lam Research\|Lam Research]]
+- شرکای زیرساخت تجهیزات لیتوگرافی و ساخت فاندری: [[../تجهیزات ساخت نیمه هادی(SME- WFE)/ASML 2\|../تجهیزات ساخت نیمه هادی(SME- WFE)/ASML 2]] | [[Applied Materials\|Applied Materials]] | [[Lam Research\|Lam Research]]
 
 ### مشتریان کلیدی، هایپراسکیلرها و قطب‌های مصرف
 - غول‌های ارائه‌دهنده خدمات ابری و توسعه‌دهندگان چیپ‌های هوش مصنوعی: [[Amazon\|Amazon]] (AWS) | [[Microsoft\|Microsoft]] (Azure) | [[Alphabet\|Alphabet]] (Google Cloud)

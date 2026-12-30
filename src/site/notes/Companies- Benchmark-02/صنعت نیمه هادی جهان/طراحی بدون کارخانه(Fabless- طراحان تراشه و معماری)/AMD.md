@@ -218,7 +218,7 @@ tags:
 - تأمین‌کنندگان حافظه‌های پهن‌باند (HBM3e): SK Hynix | Samsung Electronics | Micron Technology
 - شرکای بسته‌بندی و تست نیمه‌هادی: [[Companies- Benchmark-02/صنعت نیمه هادی جهان/ریخته گری(Foundry- تولید ویفر و ساخت فیزیکی تراشه)/TSMC\|TSMC]] (CoWoS/SoIC) | Tongfu Microelectronics | [[ASE Technology Holding\|ASE Technology Holding]]
 - تأمین‌کنندگان سامانه‌های اتوماسیون طراحی (EDA): [[Synopsys\|Synopsys]] | [[Cadence Design Systems\|Cadence Design Systems]]
-- تجهیزات لیتوگرافی فاندری همکار: [[ASML\|ASML]]
+- تجهیزات لیتوگرافی فاندری همکار: [[../تجهیزات ساخت نیمه هادی(SME- WFE)/ASML 2\|../تجهیزات ساخت نیمه هادی(SME- WFE)/ASML 2]]
 
 ### مشتریان کلیدی، هایپراسکیلرها و پلتفرم‌ها
 - غول‌های ارائه‌دهنده خدمات ابری و هوش مصنوعی: [[Microsoft\|Microsoft]] (Azure) | [[Amazon\|Amazon]] (AWS) | [[Alphabet\|Alphabet]] (Google Cloud) | Oracle Cloud | Meta
