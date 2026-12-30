@@ -1,4 +1,5 @@
 ---
+dg-publish: true
 title: نقشه زنجیره ارزش نیمه‌هادی و اثر آن بر اقتصاد جهانی
 tags:
   - Semiconductors
