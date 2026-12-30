@@ -70,7 +70,4 @@ AI_Cloud -->|موتور بهره‌وری و دیجیتال‌سازی| GlobalGD
 Auto -->|تولید سالانه ۸۵ میلیون خودرو| GlobalGDP
 Telecom -->|اتصال ۵ میلیارد کاربر اینترنت| GlobalGDP
 Mil_Med -->|امنیت ملی و زیرساخت‌های حیاتی| GlobalGDP
-AI_Cloud -->|موتور بهره‌وری و دیجیتال‌سازی| GlobalGDP
-Auto -->|تولید سالانه ۸۵ میلیون خودرو| GlobalGDP
-Telecom -->|اتصال ۵ میلیارد کاربر اینترنت| GlobalGDP
-Mil_Med -->|امنیت ملی و زیرساخت‌های حیاتی| GlobalGDP
+
